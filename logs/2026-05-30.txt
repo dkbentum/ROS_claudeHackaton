@@ -1,0 +1,54 @@
+2026-05-30 12:02:46 | ROOM_1 | total=107 motion=23 stationary=84
+2026-05-30 12:02:55 | ROOM_1 | total=263 motion=17 stationary=246
+2026-05-30 12:02:56 | ROOM_1 | total=94 motion=33 stationary=61
+2026-05-30 12:03:01 | ROOM_1 | total=281 motion=50 stationary=231
+2026-05-30 13:04:42 | ROOM_1 | 108 | 12 | 96 | Client | Client
+2026-05-30 13:04:42 | ROOM_1 | 165 | 21 | 144 | Client | Client
+2026-05-30 13:04:42 | ROOM_1 | 118 | 43 | 75 | Client | Client
+2026-05-30 13:04:42 | ROOM_1 | 164 | 41 | 123 | Client | Client
+2026-05-30 13:04:42 | ROOM_1 | 271 | 110 | 161 | Client | Worker
+2026-05-30 13:04:42 | ROOM_1 | 60 | 21 | 39 | Client | Client
+2026-05-30 13:04:42 | ROOM_1 | 256 | 23 | 233 | Client | Client
+2026-05-30 13:04:42 | ROOM_1 | 191 | 60 | 131 | Client | Client
+2026-05-30 13:04:42 | ROOM_1 | 91 | 29 | 62 | Client | Client
+2026-05-30 13:04:42 | ROOM_1 | 287 | 122 | 165 | Client | Worker
+2026-05-30 13:05:10 | ROOM_1 | 118 | 50 | 68 | Client | Client
+2026-05-30 13:05:10 | ROOM_1 | 128 | 30 | 98 | Client | Client
+2026-05-30 13:05:10 | ROOM_1 | 185 | 25 | 160 | Client | Client
+2026-05-30 13:05:10 | ROOM_1 | 222 | 35 | 187 | Client | Client
+2026-05-30 13:05:10 | ROOM_1 | 298 | 68 | 230 | Client | Client
+2026-05-30 13:05:10 | ROOM_1 | 73 | 12 | 61 | Client | Client
+2026-05-30 13:05:10 | ROOM_1 | 187 | 46 | 141 | Client | Client
+2026-05-30 13:05:10 | ROOM_1 | 218 | 33 | 185 | Client | Client
+2026-05-30 13:05:10 | ROOM_1 | 169 | 26 | 143 | Client | Client
+2026-05-30 13:05:10 | ROOM_1 | 97 | 45 | 52 | Client | Client
+2026-05-30 13:38:55 | ROOM_1 | 256 | 68 | 188 | Client | Client
+2026-05-30 13:38:56 | ROOM_1 | 86 | 31 | 55 | Client | Client
+2026-05-30 13:38:56 | ROOM_1 | 273 | 93 | 180 | Client | Client
+2026-05-30 13:38:56 | ROOM_1 | 239 | 88 | 151 | Client | Client
+2026-05-30 13:38:56 | ROOM_1 | 188 | 19 | 169 | Client | Client
+2026-05-30 13:38:56 | ROOM_1 | 92 | 28 | 64 | Client | Client
+2026-05-30 13:38:56 | ROOM_1 | 125 | 39 | 86 | Client | Client
+2026-05-30 13:38:56 | ROOM_1 | 245 | 72 | 173 | Client | Client
+2026-05-30 13:38:56 | ROOM_1 | 251 | 16 | 235 | Client | Client
+2026-05-30 13:38:56 | ROOM_1 | 237 | 39 | 198 | Client | Client
+2026-05-30 13:39:46 | ROOM_1 | 225 | 53 | 172 | Client | Client
+2026-05-30 13:39:46 | ROOM_1 | 108 | 30 | 78 | Client | Client
+2026-05-30 13:39:46 | ROOM_1 | 119 | 43 | 76 | Client | Client
+2026-05-30 13:39:46 | ROOM_1 | 155 | 21 | 134 | Client | Client
+2026-05-30 13:39:46 | ROOM_1 | 231 | 33 | 198 | Client | Client
+2026-05-30 13:39:46 | ROOM_1 | 94 | 33 | 61 | Client | Client
+2026-05-30 13:39:46 | ROOM_1 | 288 | 135 | 153 | Client | Worker
+2026-05-30 13:39:46 | ROOM_1 | 170 | 26 | 144 | Client | Client
+2026-05-30 13:39:46 | ROOM_1 | 206 | 80 | 126 | Client | Worker
+2026-05-30 13:39:46 | ROOM_1 | 171 | 61 | 110 | Client | Worker
+2026-05-30 13:41:20 | ROOM_1 | 77 | 15 | 62 | Client | Client
+2026-05-30 13:41:20 | ROOM_1 | 118 | 33 | 85 | Client | Client
+2026-05-30 13:41:20 | ROOM_1 | 292 | 52 | 240 | Client | Client
+2026-05-30 13:41:20 | ROOM_1 | 192 | 41 | 151 | Client | Client
+2026-05-30 13:41:20 | ROOM_1 | 261 | 33 | 228 | Client | Client
+2026-05-30 13:41:20 | ROOM_1 | 198 | 74 | 124 | Client | Client
+2026-05-30 13:41:20 | ROOM_1 | 227 | 69 | 158 | Client | Client
+2026-05-30 13:41:20 | ROOM_1 | 207 | 101 | 106 | Client | Worker
+2026-05-30 13:41:20 | ROOM_1 | 220 | 78 | 142 | Client | Client
+2026-05-30 13:41:20 | ROOM_1 | 275 | 28 | 247 | Client | Client

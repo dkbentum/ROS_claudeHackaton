@@ -1,0 +1,19 @@
+# Logs
+backend/logs/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+backend/.env
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
